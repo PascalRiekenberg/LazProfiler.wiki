@@ -1,1 +1,1 @@
-Welcome to the [LazProfiler](http://wiki.freepascal.org/LazProfiler) wiki!
+Welcome to the [LazProfiler Wiki](http://wiki.freepascal.org/LazProfiler)!
